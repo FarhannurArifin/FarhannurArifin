@@ -1,25 +1,39 @@
-### Hi, I'm Farhannur Arifin 👋
+![Farhannur Arifin — Web Developer](./img/banner.png)
 
-Informatics graduate (S.Kom, Universitas Widyatama) from Tarakan, North Kalimantan.
-After 3 years managing social media and ads for a business, I now build websites that are clean, fast, and comfortable on every screen.
+<p align="center">
+  <a href="https://farhanarifin.pages.dev"><img src="https://img.shields.io/badge/Portfolio-farhanarifin.pages.dev-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://instagram.com/farhannur.arifin"><img src="https://img.shields.io/badge/Instagram-@farhannur.arifin-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
-- 🌐 Portfolio: [farhanarifin.pages.dev](https://farhanarifin.pages.dev)
-- 🛍️ Latest live project: [farpum.id](https://farpum.id), an online perfume decant store
-- 🌱 Currently learning: TypeScript, Astro, and databases (Supabase, Cloudflare D1)
+## About Me
 
-#### Tools I use
+**Informatics graduate (S.Kom) from Universitas Widyatama, based in Tarakan, North Kalimantan.**
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+After three years managing social media and ads for a business, I now build websites that are clean, fast, and comfortable on every screen, from online stores to landing pages.
 
-#### Featured project
+- 🛍️ Latest live project: **[farpum.id](https://farpum.id)**, an online perfume decant store
+- 🌱 Currently learning: TypeScript, Astro, and databases
+- 🤖 I build with AI-assisted ("vibe") coding and check every detail myself
+
+## Tech Stack
+
+[![Tech stack](https://skillicons.dev/icons?i=html,css,js,ts,astro,supabase,cloudflare,vercel,git,github,vscode&theme=dark&perline=11)](https://skillicons.dev)
+
+## Featured Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [farhan-portfolio](https://github.com/FarhannurArifin/farhan-portfolio) | This portfolio: 3D journey tunnel, hobby stories, comment wall | Astro · TypeScript · GSAP · Cloudflare D1 |
+| **[farhan-portfolio](https://github.com/FarhannurArifin/farhan-portfolio)** | This portfolio: 3D journey tunnel, hobby stories, visitor comments | Astro · TypeScript · GSAP · Cloudflare D1 |
+| **[farpum.id](https://farpum.id)** | Online store for perfume decants, with catalog & WhatsApp ordering | HTML · CSS · JavaScript · Supabase · Cloudflare |
+
+## GitHub Stats
+
+![GitHub streak](https://streak-stats.demolab.com/?user=FarhannurArifin&theme=dark&background=0F0F10&ring=FF6436&fire=FF6436&currDate=FF6436&hide_border=true)
+
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarhannurArifin/FarhannurArifin/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FarhannurArifin/FarhannurArifin/output/snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/FarhannurArifin/FarhannurArifin/output/snake.svg" />
+</picture>
